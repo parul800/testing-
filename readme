@@ -1,0 +1,26 @@
+﻿SPASO-2.0/
+│
+├── index.html
+├── games.html
+├── trailers.html
+├── downloads.html
+├── eva.html
+├── admin.html
+│
+├── assets/
+│   ├── css/
+│   │   ├── main.css
+│   │   ├── eva.css
+│   │   └── admin.css
+│   │
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── eva.js
+│   │   └── admin.js
+│   │
+│   ├── images/
+│   │   └── logo.png
+│   │
+│   └── fonts/
+│
+└── README.md
